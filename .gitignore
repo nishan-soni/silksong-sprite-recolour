@@ -1,0 +1,23 @@
+# .NET build output
+bin/
+obj/
+*.dll
+*.pdb
+*.deps.json
+.vs/
+.idea/
+
+# Game-derived material: never commit (copyrighted)
+atlas-dump/
+tk2d-dump.txt
+decomp*/
+*.assets
+
+
+spikes/
+docs/
+# Local experiments, spikes and design notes (not committed)
+experiments/
+
+# Machine-specific build paths
+local.props
