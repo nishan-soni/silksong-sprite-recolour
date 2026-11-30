@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <!-- The game's Managed folder (contains Assembly-CSharp.dll, UnityEngine*.dll, TeamCherry.TK2D.dll) -->
+    <GameDir>/mnt/c/Program Files (x86)/Steam/steamapps/common/Hollow Knight Silksong/Hollow Knight Silksong_Data/Managed</GameDir>
+    <!-- The BepInEx core folder of the r2modman profile (contains BepInEx.dll, 0Harmony.dll) -->
+    <BepDir>/mnt/c/Users/YOU/AppData/Roaming/r2modmanPlus-local/HollowKnightSilksong/profiles/dev/BepInEx/core</BepDir>
+    <!-- Where the built plugin is copied after every build -->
+    <DeployDir>/mnt/c/Users/YOU/AppData/Roaming/r2modmanPlus-local/HollowKnightSilksong/profiles/dev/BepInEx/plugins/SpriteRecolor</DeployDir>
+  </PropertyGroup>
+</Project>
